@@ -1,7 +1,7 @@
 import requests
 import json
 
-API_KEY = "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"  # <-- paste your key here
+API_KEY = "sk-or-v1-...."  # <-- paste your key here
 
 def generate_structured_prompt(user_input):
     url = "https://openrouter.ai/api/v1/chat/completions"
